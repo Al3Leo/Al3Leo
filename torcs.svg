@@ -1,0 +1,21 @@
+<svg width="1200" height="352" viewBox="0 0 1200 352" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="TORCS Racing Agent">
+<title>TORCS Racing Agent</title><desc>Illustrative lap on a schematic track. This animation does not reproduce recorded telemetry.</desc><defs><radialGradient id="halo0"><stop stop-color="#fff"/><stop offset=".065" stop-color="#8bcbff" stop-opacity=".95"/><stop offset=".18" stop-color="#8bcbff" stop-opacity=".4"/><stop offset=".49" stop-color="#8bcbff" stop-opacity=".095"/><stop offset="1" stop-color="#8bcbff" stop-opacity="0"/></radialGradient><radialGradient id="halo1"><stop stop-color="#fff"/><stop offset=".065" stop-color="#dab5ff" stop-opacity=".95"/><stop offset=".18" stop-color="#dab5ff" stop-opacity=".4"/><stop offset=".49" stop-color="#dab5ff" stop-opacity=".095"/><stop offset="1" stop-color="#dab5ff" stop-opacity="0"/></radialGradient><radialGradient id="halo2"><stop stop-color="#fff"/><stop offset=".065" stop-color="#ffbec6" stop-opacity=".95"/><stop offset=".18" stop-color="#ffbec6" stop-opacity=".4"/><stop offset=".49" stop-color="#ffbec6" stop-opacity=".095"/><stop offset="1" stop-color="#ffbec6" stop-opacity="0"/></radialGradient><radialGradient id="halo3"><stop stop-color="#fff"/><stop offset=".065" stop-color="#9cc5ff" stop-opacity=".95"/><stop offset=".18" stop-color="#9cc5ff" stop-opacity=".4"/><stop offset=".49" stop-color="#9cc5ff" stop-opacity=".095"/><stop offset="1" stop-color="#9cc5ff" stop-opacity="0"/></radialGradient><g id="flare"><path fill="#fff" d="M0 -43Q1 -2 5 -1L36 0 5 1Q1 2 0 43Q-1 2 -5 1L-36 0 -5 -1Q-1 -2 0 -43"/><path fill="#effaff" opacity=".8" d="M-15 -15 0 -1 15 -15 1 0 15 15 0 1 -15 15 -1 0Z"/><circle r="4.7" fill="#fff"/></g></defs>
+<defs>
+<pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.2" fill="#abcffe" opacity=".27"/></pattern>
+<radialGradient id="radiance"><stop stop-color="#e1baff" stop-opacity=".16"/><stop offset="1" stop-color="#e1baff" stop-opacity="0"/></radialGradient>
+</defs>
+<style>.still{display:none}@media(prefers-reduced-motion:reduce){.still{display:inline}.move{display:none}}</style>
+<rect width="1200" height="352" rx="22" fill="#030610"/>
+<ellipse cx="872" cy="180" rx="320" ry="176" fill="url(#radiance)"/>
+<rect width="610" x="555" y="12" height="323" rx="20" fill="url(#grid)"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#f1f5ff">
+<text x="60" y="111" font-family="Menlo,monospace" font-size="21" letter-spacing="2.8" fill="#e1baff">BEHAVIORAL CLONING</text>
+<text x="58" y="188" font-size="55" letter-spacing="-2" font-weight="600">Racing line</text>
+<text x="60" y="244" font-size="28" fill="#c6d2e6">Best simulated lap  ·  1:49.20</text></g>
+<g transform="translate(581 -9) scale(.8)">
+<path d="M152 316 C94 281 79 207 146 169 C204 136 277 73 334 94 S396 173 463 155 S580 66 604 134 S497 218 512 253 C534 303 614 289 578 349 S410 400 365 345 S350 220 288 255 S219 359 152 316Z" fill="none" stroke="#9e8cb4" stroke-width="38"/>
+<path d="M152 316 C94 281 79 207 146 169 C204 136 277 73 334 94 S396 173 463 155 S580 66 604 134 S497 218 512 253 C534 303 614 289 578 349 S410 400 365 345 S350 220 288 255 S219 359 152 316Z" fill="none" stroke="#17142f" stroke-width="33"/>
+<path d="M152 316 C94 281 79 207 146 169 C204 136 277 73 334 94 S396 173 463 155 S580 66 604 134 S497 218 512 253 C534 303 614 289 578 349 S410 400 365 345 S350 220 288 255 S219 359 152 316Z" fill="none" stroke="#cab9ff" stroke-width="2.8" stroke-dasharray="5 6"/>
+<path d="M143 332L161 300" stroke="white" stroke-dasharray="4 3" stroke-width="7"/>
+<g transform="translate(152 316)"><g class="move"><animateMotion path="M0 0 C-58 -35 -73 -109 -6 -147 C52 -180 125 -243 182 -222 S244 -143 311 -161 S428 -250 452 -182 S345 -98 360 -63 C382 -13 462 -27 426 33 S258 84 213 29 S198 -96 136 -61 S67 43 0 0Z" dur="8s" rotate="auto" repeatCount="indefinite"/><circle r="71" fill="url(#halo1)"/><circle r="11" fill="white"/></g></g>
+<g class="still" transform="translate(152 316)"><circle r="71" fill="url(#halo1)"/><circle r="11" fill="white"/></g></g></svg>
