@@ -2,7 +2,7 @@
 
 I’m a master’s student in **Computer Engineering** at the **University of Salerno**. I study software for cognitive and mobile robots, autonomous and connected vehicles, machine learning and artificial vision.
 
-[Explore the constellation ↗](https://al3leo.github.io/Al3Leo/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/alessio-leo-635aa8359/)
+[Explore my works ↗](https://al3leo.github.io/Al3Leo/) &nbsp; · &nbsp; [LinkedIn ↗](https://www.linkedin.com/in/alessio-leo-635aa8359/)
 
 ### Selected projects
 
